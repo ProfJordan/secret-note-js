@@ -225,6 +225,7 @@ Contributions are welcome! Please feel free to fork the repository, make changes
 
 - Conversion of the original [Secret Note](https://github.com/ProfJordan/secret-note) Flask version by Jordan Halliday [@ProfJordan](https://www.github.com/ProfJordan)
 - Node.js conversion maintains feature parity with the original application
+- [Buy me a Beer 🍺](https://buymeacoffee.com/pinebee)
 
 ## ⚠️ Security Notice
 
