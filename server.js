@@ -12,20 +12,35 @@ app.set("views", path.join(__dirname, "views"));
 
 // Middleware
 app.use(express.urlencoded({ extended: false }));
-app.use(express.static(path.join(__dirname, "static")));
+// Serve static assets under the '/static' URL to match template paths
+app.use("/static", express.static(path.join(__dirname, "static")));
 
 /**
- * GET / - Display the form to create a new secret note
+ * GET / - Display the landing page
  */
 app.get("/", (req, res) => {
+  res.render("landing");
+});
+
+/**
+ * GET /create - Display the form to create a new secret note
+ */
+app.get("/demo", (req, res) => {
+  res.render("demo");
+});
+
+/**
+ * GET /create - Display the form to create a new secret note
+ */
+app.get("/create", (req, res) => {
   res.render("index");
 });
 
 /**
- * POST / - Create a new secret note
+ * POST /create - Create a new secret note
  * Accepts form data with 'message' and optional 'salt' fields
  */
-app.post("/", async (req, res) => {
+app.post("/create", async (req, res) => {
   const { message, salt } = req.body;
 
   // Validate message
